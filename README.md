@@ -1,5 +1,7 @@
 # Smart Calculator 🧮
 
+[![Tests](https://github.com/youssefshawat/smart-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/youssefshawat/smart-calculator/actions/workflows/tests.yml)
+
 A Python calculator with a **Tkinter GUI** and a terminal mode.
 Expressions are evaluated safely by walking the `ast` tree — no `eval`,
 so typed input can never run arbitrary code.
